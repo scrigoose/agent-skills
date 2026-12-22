@@ -27,6 +27,13 @@
 | D23 | `/create-spec` looks for gaps and contradictions before writing. | In the trial, an export without an import was noticed only afterwards. |
 | D24 | Both skills propose a split when the subject covers several parts that could be built and checked separately. | The trial put a whole game, with 48 decisions, into one spec. |
 | D25 | When a decision changes, the whole log is reread and every contradicted entry is marked, even if only partly. | In the trial, older entries still contradicted a changed rule. |
+| D26 | Technical foundations, such as the language, framework, data storage and hosting, are settled in the interview or the spec, not while creating tasks. | Cost, hosting and the split into tasks depend on them. In the trial, the stack was missed until the tasks and then accepted without a comparison. |
+| D27 | `/interview` checks the foundations before it finishes. | It is the earliest place to decide them. |
+| D28 | `/create-spec` asks about each missing foundation separately, with at least one alternative. | A recommendation alone invites accepting it unexamined. |
+| D29 | A postponed decision is listed as open together with what it blocks. | It stays visible to whoever plans the work. |
+| D30 | In an existing project, foundations are read from the code instead of asked about. | The user shouldn't be asked for what can be looked up. |
+| D31 | Gaps are looked for in every feature, not only in the main behaviour. | In the trial, five smaller rules, such as the order of hints, were first noticed while creating tasks. |
+| D32 | A detail belongs in the spec if the user could notice it or reasonably want it otherwise. | Separates product decisions from implementation details. |
 
 ## Open
 

@@ -5,8 +5,9 @@ Agent skills for generic software development with AI.
 |---|---|
 | [`/interview`](skills/interview/SKILL.md) | Settle the decisions behind an idea, problem or design, and record them |
 | [`/create-spec`](skills/create-spec/SKILL.md) | Create or update a spec based on those decisions |
+| [`/create-tasks`](skills/create-tasks/SKILL.md) | Split a spec into tasks that can each be built in one session |
 
-Both run only when you type them, and keep a domain glossary and ADRs up to date.
+They run only when you type them. The first two also keep a domain glossary and ADRs up to date.
 
 ## Install
 

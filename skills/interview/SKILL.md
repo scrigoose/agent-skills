@@ -55,6 +55,10 @@ If the user answers only some questions, the others stay open. If they ask you t
 
 Before finishing, take the main behaviour and try to state how someone would check that it works: what counts as success, what as failure, and how anything measured is calculated. Wherever you would have to guess, ask another round.
 
+Then go through the other features in the same way, more briefly: repeating or returning to them, what they might reveal or how they might be abused, and how they behave while something they depend on is still open. Offer what you find as assumptions, unless it deserves a question.
+
+If the subject will be built as software, check its technical foundations too: languages and frameworks, where data is stored, where it runs, and which outside services it needs. In an existing project, the code usually answers this, so ask only about what the subject adds or changes. Ask about what is missing one decision at a time, comparing your recommendation with at least one real alternative. If the user wants to postpone one, record it as an open item and say what it blocks.
+
 Finish when that check passes and no question you could settle by asking would change the outcome, or when the user wants to stop. Then:
 
 1. Summarise the outcome in a few lines, including what is out of scope and what remains open.

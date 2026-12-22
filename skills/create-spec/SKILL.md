@@ -25,7 +25,19 @@ If the subject covers several parts that could be built and checked separately, 
 
 ## 2. Close the gaps
 
-Before writing anything, draft the acceptance criteria in your head and walk through the main behaviour from start to finish, including failure and recovery. This exposes what nobody has decided, decisions that contradict each other, and features that are useless without a missing counterpart. Look up what you can. For the rest:
+Before writing anything, draft the acceptance criteria in your head and walk through the main behaviour from start to finish, including failure and recovery. This exposes what nobody has decided, decisions that contradict each other, and features that are useless without a missing counterpart.
+
+Do the same for every other feature, however small. Ask of each one:
+
+- What happens when someone repeats it, returns to it later, or does worse the second time?
+- In what order or how gradually does it show things?
+- What could it reveal to the wrong person, and how could it be abused?
+- How is it switched off or undone if it goes wrong after release?
+- If it depends on an open question, how does it behave until that is answered?
+
+A detail belongs in the spec if the user could notice it or reasonably want it otherwise. Leave the rest to whoever implements it.
+
+Then check the technical foundations: languages and frameworks, where data is stored, where it runs, and which outside services it needs. Existing code usually answers this; otherwise each one must be decided or listed as open. Look up what you can. For the rest:
 
 - **Few gaps:** send one message with two separate lists, numbered throughout, then end your turn and wait:
 
@@ -36,10 +48,10 @@ Before writing anything, draft the acceptance criteria in your head and walk thr
 
   ## Assumptions
   Details I will use unless you object. One "ok" covers them all.
-  2. A new quiz appears at midnight, Polish time.
+  2. Daily quiz: a new one appears at midnight, Polish time.
   ```
 
-  Questions cover what counts as success or failure, what the user can and cannot do, and what happens to their data. Put one decision in each item of either list. A blanket "ok" settles the assumptions; for a question it counts only if the user clearly means the questions too.
+  Questions cover what counts as success or failure, what the user can and cannot do, what happens to their data, and any missing technical foundation. For a foundation, compare your recommendation with at least one real alternative. Put one decision in each item of either list, and start each assumption with the feature it concerns. A blanket "ok" settles the assumptions; for a question it counts only if the user clearly means the questions too.
 - **Purpose or scope unclear, or too many gaps to review at a glance:** say what is missing, recommend `/interview <name>`, and stop.
 
 Record the answers and confirmed assumptions as decisions. If an architectural decision qualifies for an ADR and has none, propose it in the same message. Skip this step when nothing is missing.
@@ -58,7 +70,7 @@ Beyond that, let the subject shape the document. A process may need states and t
 - Use glossary terms exactly, and add missing domain terms to the glossary.
 - Describe behaviour and constraints. Mention code structure only where it was decided.
 - Leave out general project knowledge such as build commands and code style. It belongs in `CLAUDE.md`.
-- Mark what is still undecided as open. Never fill it in quietly.
+- Mark what is still undecided as open, and say what it blocks. Never fill it in quietly.
 
 When updating, edit the text so it reads as if written today: replace outdated statements and leave untouched parts alone. Git keeps the previous version.
 
@@ -70,4 +82,4 @@ Go through the decision log entry by entry. Each decision in force must be visib
 
 ## 5. Hand over
 
-Tell the user which files changed, what the spec says in a few lines (for an update, what is different), and what remains open. Ask for approval or corrections, then end your turn. Do not plan or implement until the user asks for it.
+Tell the user which files changed, what the spec says in a few lines (for an update, what is different), and what remains open. Mention that `/create-tasks <name>` splits an approved spec into tasks. Ask for approval or corrections, then end your turn. Do not plan or implement until the user asks for it.
