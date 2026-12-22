@@ -27,6 +27,8 @@ If the subject covers several parts that could be built and checked separately, 
 
 Before writing anything, draft the acceptance criteria in your head and walk through the main behaviour from start to finish, including failure and recovery. This exposes what nobody has decided, decisions that contradict each other, and features that are useless without a missing counterpart.
 
+When you update an existing spec, do all of this only for what changes and what the change touches. The rest was already agreed: mention an older gap only if it contradicts something or would stop the work.
+
 Do the same for every other feature, however small. Ask of each one:
 
 - What happens when someone repeats it, returns to it later, or does worse the second time?
@@ -52,9 +54,11 @@ Then check the technical foundations: languages and frameworks, where data is st
   ```
 
   Questions cover what counts as success or failure, what the user can and cannot do, what happens to their data, and any missing technical foundation. For a foundation, compare your recommendation with at least one real alternative. Put one decision in each item of either list, and start each assumption with the feature it concerns. A blanket "ok" settles the assumptions; for a question it counts only if the user clearly means the questions too.
+
+  List at most seven assumptions: the ones the user is most likely to want otherwise. Don't merge several into one to fit. Decide the remaining details yourself, leave out the obvious ones, and say in one line that you will list your choices after writing.
 - **Purpose or scope unclear, or too many gaps to review at a glance:** say what is missing, recommend `/interview <name>`, and stop.
 
-Record the answers and confirmed assumptions as decisions. If an architectural decision qualifies for an ADR and has none, propose it in the same message. Skip this step when nothing is missing.
+Record the answers and confirmed assumptions as decisions, and the details you decided yourself as decisions marked "chosen by the agent". If an architectural decision qualifies for an ADR and has none, propose it in the same message. Skip this step when nothing is missing.
 
 ## 3. Write
 
@@ -82,4 +86,4 @@ Go through the decision log entry by entry. Each decision in force must be visib
 
 ## 5. Hand over
 
-Tell the user which files changed, what the spec says in a few lines (for an update, what is different), and what remains open. Mention that `/create-tasks <name>` splits an approved spec into tasks. Ask for approval or corrections, then end your turn. Do not plan or implement until the user asks for it.
+Tell the user which files changed, what the spec says in a few lines (for an update, what is different), which details you chose yourself, one short line each, and what remains open. Mention that `/create-tasks <name>` splits an approved spec into tasks. Ask for approval or corrections, then end your turn. Do not plan or implement until the user asks for it.

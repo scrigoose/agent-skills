@@ -32,8 +32,11 @@
 | D28 | `/create-spec` asks about each missing foundation separately, with at least one alternative. | A recommendation alone invites accepting it unexamined. |
 | D29 | A postponed decision is listed as open together with what it blocks. | It stays visible to whoever plans the work. |
 | D30 | In an existing project, foundations are read from the code instead of asked about. | The user shouldn't be asked for what can be looked up. |
-| D31 | Gaps are looked for in every feature, not only in the main behaviour. | In the trial, five smaller rules, such as the order of hints, were first noticed while creating tasks. |
+| D31 | Gaps are looked for in every feature, not only in the main behaviour. Limited by D33. | In the trial, five smaller rules, such as the order of hints, were first noticed while creating tasks. |
 | D32 | A detail belongs in the spec if the user could notice it or reasonably want it otherwise. | Separates product decisions from implementation details. |
+| D33 | When a spec is updated, `/create-spec` looks for gaps only in what changes and what the change touches. | Every full pass finds something new, so the user would never be done. |
+| D34 | `/create-spec` lists at most seven assumptions in a message. | The user found the long lists tiring; a simple article search had produced 15. |
+| D35 | `/create-spec` decides the remaining details itself and lists them after writing. | They stay visible and can still be questioned. |
 
 ## Open
 
@@ -42,4 +45,3 @@ To be checked in the next real interview:
 - Does the interview now go on until the main behaviour can be checked? Settled if `/create-spec` has no questions left about what counts as success.
 - Are open items that need trying recorded usefully? Settled if a prototype can be planned from them alone.
 - Does `/create-spec` propose a split for a large subject? Settled by running it on one.
-- Is a message with many assumptions too long to review? Settled by whether the user reads them or confirms them blindly.
