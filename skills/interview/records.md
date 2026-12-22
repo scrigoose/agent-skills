@@ -26,9 +26,10 @@ If the project already keeps any of these elsewhere or in another format, follow
 - Who may export another team's data?
 ```
 
+- One decision per entry, so that each can change on its own. If you need "and" to join two choices, write two entries.
 - Numbers are permanent, because specs refer to them. Never renumber or reuse them.
-- When a decision changes, add a new one and mark the old one "replaced by D7".
-- Remove an open item once a decision settles it.
+- When a decision changes, add a new one and mark the old one "replaced by D7". Then reread the whole log and mark every other entry the change contradicts. If only part of an entry no longer holds, say which part: "D7 replaces the 24-hour limit".
+- Remove an open item once a decision settles it. For one that needs trying out, write what to try and which result settles it.
 
 ## Glossary
 

@@ -21,14 +21,28 @@ Talk and write documents in the user's language. If the project's existing docum
 
 If a spec already covers the subject, update that spec, even if the request sounds like a new feature. Create a separate one only for a subject that stands on its own.
 
+If the subject covers several parts that could be built and checked separately, propose a split before writing: a short overview spec with the purpose and boundaries, plus one spec per part. List the parts and the order you suggest, then end your turn and wait for the user's choice.
+
 ## 2. Close the gaps
 
-List what the spec needs but nobody has decided. Look up what you can. For the rest:
+Before writing anything, draft the acceptance criteria in your head and walk through the main behaviour from start to finish, including failure and recovery. This exposes what nobody has decided, decisions that contradict each other, and features that are useless without a missing counterpart. Look up what you can. For the rest:
 
-- **Few gaps:** state them as numbered assumptions, each with your proposed answer. End your turn and wait for the user to confirm or correct them.
+- **Few gaps:** send one message with two separate lists, numbered throughout, then end your turn and wait:
+
+  ```markdown
+  ## Questions
+  Each one shapes the main behaviour, so please answer them individually.
+  1. **Does finishing the quiz count as passing, whatever the score?** I recommend yes: … Otherwise …
+
+  ## Assumptions
+  Details I will use unless you object. One "ok" covers them all.
+  2. A new quiz appears at midnight, Polish time.
+  ```
+
+  Questions cover what counts as success or failure, what the user can and cannot do, and what happens to their data. Put one decision in each item of either list. A blanket "ok" settles the assumptions; for a question it counts only if the user clearly means the questions too.
 - **Purpose or scope unclear, or too many gaps to review at a glance:** say what is missing, recommend `/interview <name>`, and stop.
 
-Record confirmed assumptions as decisions. If an architectural decision qualifies for an ADR and has none, propose it in the same message. Skip this step when nothing is missing.
+Record the answers and confirmed assumptions as decisions. If an architectural decision qualifies for an ADR and has none, propose it in the same message. Skip this step when nothing is missing.
 
 ## 3. Write
 
